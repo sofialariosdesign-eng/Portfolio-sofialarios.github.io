@@ -1,0 +1,390 @@
+/* =========================
+   PROJECT CSS
+   Estilos para las páginas individuales de proyectos.
+========================= */
+
+
+/* =========================
+   CABECERA DEL PROYECTO
+========================= */
+
+.project-detail {
+  padding: 10rem 0 var(--space-xl);
+}
+
+.project-hero {
+  width: min(100% - 2rem, var(--max-width));
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-l);
+  align-items: start;
+}
+
+.project-main-image {
+  width: 100%;
+  background-color: var(--color-soft);
+  overflow: hidden;
+}
+
+.project-main-image img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  display: block;
+}
+
+.project-info {
+  max-width: 620px;
+}
+
+.project-meta {
+  font-size: var(--text-small);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--color-muted);
+  margin-bottom: var(--space-s);
+}
+
+.project-info h1 {
+  font-size: var(--text-section);
+  line-height: 1.08;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  margin-bottom: var(--space-m);
+}
+
+.project-info h2 {
+  font-size: var(--text-small);
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  margin-top: var(--space-m);
+  margin-bottom: 0.5rem;
+}
+
+.project-info p {
+  color: var(--color-muted);
+  margin-bottom: var(--space-s);
+}
+
+
+/* =========================
+   FICHA TÉCNICA
+========================= */
+
+.project-ficha {
+  margin-top: var(--space-m);
+  padding-top: var(--space-m);
+  border-top: 1px solid var(--border-soft);
+
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.8rem;
+}
+
+.project-ficha div {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: var(--space-s);
+}
+
+.project-ficha strong {
+  font-size: var(--text-small);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.project-ficha span {
+  color: var(--color-muted);
+}
+
+
+/* =========================
+   GALERÍA DEL PROYECTO
+========================= */
+
+.project-gallery {
+  width: min(100% - 2rem, var(--max-width));
+  margin: 0 auto;
+  padding: var(--space-xl) 0;
+}
+
+.project-gallery .section-heading {
+  margin-bottom: var(--space-m);
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-m);
+}
+
+.gallery-item {
+  background-color: var(--color-soft);
+  overflow: hidden;
+}
+
+.gallery-item img {
+  width: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.gallery-item.large img {
+  aspect-ratio: 16 / 10;
+}
+
+.gallery-item.vertical img {
+  aspect-ratio: 4 / 5;
+}
+
+.gallery-item.square img {
+  aspect-ratio: 1 / 1;
+}
+
+.gallery-item.wide img {
+  aspect-ratio: 16 / 8;
+}
+
+
+/* =========================
+   NAVEGACIÓN ENTRE PÁGINAS
+========================= */
+
+.project-navigation {
+  width: min(100% - 2rem, var(--max-width));
+  margin: 0 auto;
+  padding: 0 0 var(--space-xl);
+
+  display: flex;
+  justify-content: flex-end;
+}
+
+.project-navigation a {
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--color-text);
+  border-radius: 999px;
+
+  font-size: var(--text-small);
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+
+  transition: background-color var(--transition), color var(--transition), border-color var(--transition);
+}
+
+.project-navigation a:hover {
+  background-color: var(--color-text);
+  color: var(--color-bg);
+}
+
+
+/* =========================
+   RESPONSIVE GENERAL
+========================= */
+
+@media (min-width: 768px) {
+  .project-hero {
+    grid-template-columns: 1.1fr 0.9fr;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery-item.full {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 480px) {
+  .project-detail {
+    padding-top: 8rem;
+  }
+
+  .project-main-image img {
+    aspect-ratio: 4 / 5;
+  }
+
+  .project-ficha div {
+    grid-template-columns: 1fr;
+    gap: 0.2rem;
+  }
+}
+
+
+/* =========================
+   PROYECTO CAFÉ VARIABLE
+========================= */
+
+.cafevariable-gallery .gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-m);
+}
+
+@media (min-width: 768px) {
+  .cafevariable-gallery .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cafevariable-gallery .gallery-item.full {
+    grid-column: 1 / -1;
+  }
+}
+
+
+/* =========================
+   PROYECTO GIXEL
+========================= */
+
+.gixel-gallery .gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-m);
+}
+
+.gixel-gallery .gallery-item.instagram img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  display: block;
+}
+
+@media (min-width: 768px) {
+  .gixel-gallery .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+/* =========================
+   PROYECTO FLORA
+========================= */
+
+.flora-gallery .gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-m);
+}
+
+.flora-gallery .gallery-item.square img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  display: block;
+}
+
+@media (min-width: 768px) {
+  .flora-gallery .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+/* =========================
+   PROYECTO OKTOPUS
+========================= */
+
+.oktopus-gallery .gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-m);
+}
+
+.oktopus-gallery .gallery-item.vertical img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  display: block;
+}
+
+.oktopus-gallery .gallery-item.wide img {
+  width: 100%;
+  aspect-ratio: 16 / 8;
+  object-fit: cover;
+  display: block;
+}
+
+.oktopus-gallery .gallery-item.full {
+  grid-column: 1 / -1;
+}
+
+@media (min-width: 768px) {
+  .oktopus-gallery .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+/* =========================
+   PROYECTO AASARA
+========================= */
+
+.aasara-gallery .gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-m);
+}
+
+.aasara-gallery .gallery-item.vertical img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  display: block;
+}
+
+.aasara-gallery .gallery-item.wide img {
+  width: 100%;
+  aspect-ratio: 16 / 8;
+  object-fit: cover;
+  display: block;
+}
+
+.aasara-gallery .gallery-item.full {
+  grid-column: 1 / -1;
+}
+
+@media (min-width: 768px) {
+  .aasara-gallery .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+/* =========================
+   PROYECTO LA CASA ENCENDIDA
+========================= */
+
+.casaencendida-gallery .gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-m);
+}
+
+.casaencendida-gallery .gallery-item.vertical img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  display: block;
+}
+
+.casaencendida-gallery .gallery-item.wide img {
+  width: 100%;
+  aspect-ratio: 16 / 8;
+  object-fit: cover;
+  display: block;
+}
+
+.casaencendida-gallery .gallery-item.full {
+  grid-column: 1 / -1;
+}
+
+@media (min-width: 768px) {
+  .casaencendida-gallery .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

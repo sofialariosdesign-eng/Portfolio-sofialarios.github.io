@@ -1,0 +1,41 @@
+/* =========================
+   VARIABLES GENERALES
+   Aquí guardo los valores principales del diseño.
+========================= */
+
+/* Importo Satoshi desde Fontshare */
+@import url('https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap');
+
+:root {
+  /* Tipografía */
+  --font-main: 'Satoshi', Arial, sans-serif;
+
+  /* Colores principales */
+  --color-bg: #ffffff;
+  --color-text: #111111;
+  --color-muted: #666666;
+  --color-soft: #f4f4f4;
+
+  /* Bordes suaves */
+  --border-soft: rgba(0, 0, 0, 0.12);
+
+  /* Tamaños de texto */
+  --text-small: 0.78rem;
+  --text-base: 1rem;
+  --text-medium: 1.2rem;
+  --text-title: clamp(2.4rem, 5vw, 4.8rem);
+  --text-section: clamp(1.8rem, 3vw, 2.7rem);
+
+  /* Espaciados */
+  --space-xs: 0.5rem;
+  --space-s: 1rem;
+  --space-m: 2rem;
+  --space-l: 4rem;
+  --space-xl: 7rem;
+
+  /* Ancho general */
+  --max-width: 1180px;
+
+  /* Transición sencilla */
+  --transition: 0.3s ease;
+}

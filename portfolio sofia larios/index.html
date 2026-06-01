@@ -1,0 +1,185 @@
+
+      <!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Sofía Larios · Portfolio 2026</title>
+
+  <meta name="description" content="Portfolio personal de Sofía Larios. Identidad visual, tipografía y sistemas gráficos.">
+
+  <link rel="icon" href="img/monograma.png">
+
+  <link rel="stylesheet" href="css/main.css">
+
+  <script src="js/proyectos.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <a class="logo-link" href="#inicio" aria-label="Volver al inicio">
+      <img src="img/monograma.png" alt="Monograma de Sofía Larios" class="logo-img">
+    </a>
+
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- PORTADA -->
+    <section class="hero seccion-observable" id="inicio">
+      <div class="hero-content">
+        <p class="hero-meta">Portfolio 2026 · General Design</p>
+
+        <h1>SOFÍA LARIOS</h1>
+
+        <p class="hero-name">Identidad visual, tipografía y sistemas gráficos</p>
+
+        <a href="#proyectos" class="btn-primary">Ver proyectos</a>
+      </div>
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section class="about seccion-observable" id="sobre-mi">
+
+      <div class="about-text">
+        <h2>SOBRE MÍ</h2>
+
+        <p>
+          Soy Sofía Larios, estudiante de Diseño General en UEM. 
+        </p>
+
+        <p>
+          Me interesa crear identidades visuales, piezas tipográficas y sistemas gráficos que partan de una idea clara.
+        </p>
+        <p>
+          Trabajo con proyectos de branding, tipografía y dirección visual, buscando una estética limpia, coherente y funcional.
+        </p>
+      </div>
+
+      <div class="about-info">
+
+        <div>
+          <h3>Perfil</h3>
+          <p>Diseño General · UEM Madrid</p>
+        </div>
+
+        <div>
+          <h3>Enfoque</h3>
+          <p>Branding · Tipografía · Sistemas visuales</p>
+        </div>
+
+        <div>
+          <h3>Herramientas</h3>
+          <p>Illustrator · InDesign · Figma · Photoshop · Procreate · Canva · Rhino · AutoCAD · VS Code · Processing</p>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- PROYECTOS -->
+    <section class="projects seccion-observable" id="proyectos">
+      <div class="section-heading">
+        <h2>PROYECTOS</h2>
+        <p>Proyectos desarrollados desde el concepto hasta su aplicación visual.</p>
+      </div>
+
+      <div class="filter-buttons" aria-label="Filtros de proyectos">
+        <button class="filter-btn active" type="button" data-filter="todos">Todos</button>
+        <button class="filter-btn" type="button" data-filter="branding">Branding</button>
+        <button class="filter-btn" type="button" data-filter="tipografia">Tipografía</button>
+      </div>
+
+      <div class="carousel-wrapper" aria-label="Carrusel de proyectos principales">
+        <div class="carousel-track" id="galeria-carrusel">
+        </div>
+      </div>
+
+      <div class="extra-projects" id="galeria-extra">
+      </div>
+    </section>
+
+    <!-- ILUSTRACIONES -->
+    <section class="visual-section seccion-observable">
+      <div class="section-heading">
+        <h2>ILUSTRACIONES</h2>
+        <p>Elaboradas en Procreate.</p>
+      </div>
+
+      <div class="illustration-grid">
+        <img src="img/ilustracion1.png" alt="Ilustración realizada en Procreate 1">
+        <img src="img/ilustracion2.png" alt="Ilustración realizada en Procreate 2">
+        <img src="img/ilustracion3.png" alt="Ilustración realizada en Procreate 3">
+        <img src="img/ilustracion4.png" alt="Ilustración realizada en Procreate 4">
+        <img src="img/ilustracion5.png" alt="Ilustración realizada en Procreate 5">
+        <img src="img/ilustracion6.png" alt="Ilustración realizada en Procreate 6">
+      </div>
+    </section>
+
+    <!-- VINILOS -->
+    <section class="vinyl-section seccion-observable">
+      <div class="section-heading">
+        <h2>VINILOS</h2>
+        <p>Elaborados en Procreate.</p>
+      </div>
+
+      <div class="vinyl-carousel" aria-label="Carrusel de vinilos">
+        <div class="vinyl-track">
+          <img src="img/vinilotheweekend.png" alt="Diseño de vinilo The Weeknd">
+          <img src="img/vinilojourney.png" alt="Diseño de vinilo Journey">
+          <img src="img/vinilotheweekend.png" alt="">
+          <img src="img/vinilojourney.png" alt="">
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="contact seccion-observable" id="contacto">
+      <div class="contact-layout">
+
+        <div class="contact-text">
+          <h2>CONTACTO</h2>
+        </div>
+
+        <div class="contact-links">
+          <a href="mailto:sofialarios.design@gmail.com" id="email-link">
+            sofialarios.design@gmail.com
+          </a>
+
+          <button class="copy-btn" type="button" id="copy-email">
+            Copiar email
+          </button>
+
+          <div class="social-links">
+            <a href="https://www.instagram.com/sofialarios.design" target="_blank" rel="noopener noreferrer">
+              Instagram · sofialarios.design
+            </a>
+
+            <a href="https://www.linkedin.com/in/sofia-larios/" target="_blank" rel="noopener noreferrer">
+              LinkedIn · sofia-larios
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p>© 2026 · Sofía Larios · Madrid</p>
+    <a href="#inicio">Volver arriba</a>
+  </footer>
+
+</body>
+</html>
